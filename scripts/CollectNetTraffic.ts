@@ -29,8 +29,7 @@ const WEBSITES: string[] = [
 ];
 
 async function Fetch_NetTrafficChromium(_siteURL: string):Promise<ResultURL[]> {
-    const browser: Browser = await webkit.launch({
-            headless: true
+    const browser: Browser = await chromium.launch({            headless: true
         });
 
     try{
@@ -95,8 +94,7 @@ async function Fetch_NetTrafficFirefox(_siteURL: string):Promise<ResultURL[]> {
     
 }
 async function Fetch_NetTrafficWebkit(_siteURL: string):Promise<ResultURL[]> {
-    const browser: Browser = await firefox.launch({
-            headless: true
+    const browser: Browser = await webkit.launch({            headless: true
         });
 
     try{
