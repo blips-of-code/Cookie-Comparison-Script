@@ -27,11 +27,14 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+      - name: Install All Browsers
+        run: npx playwright install --with-deps chromium firefox webkit
 
       - name: Collect Cookies
         run: npm run collect-cookies
+
+      - name: Collect Network Traffic
+        run: npm run collect-nettraffic
 
       - name: Build Website
         run: npm run build
