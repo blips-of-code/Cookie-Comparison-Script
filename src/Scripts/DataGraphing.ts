@@ -75,9 +75,9 @@ export function make_piecharts_chrome(_htmlTags: string[]): void {
         data_traces3.push(site as Data);
     });
 
-    Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout);
-    Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout);
-    Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout);
+Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout, graphConfig);
+Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout, graphConfig);
+Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout, graphConfig);
 }
 /**Make set of pie charts, one for each run, for the Firefox browser
  * Each plot contains four subplots, one for each website
@@ -130,9 +130,9 @@ export function make_piecharts_firefox(_htmlTags: string[]): void {
         data_traces3.push(site as Data);
     });
 
-    Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout);
-    Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout);
-    Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout);
+Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout, graphConfig);
+Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout, graphConfig);
+Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout, graphConfig);
 
 }
 /**Make set of pie charts, one for each run, for the Webkit browser
