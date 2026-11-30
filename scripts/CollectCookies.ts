@@ -1,6 +1,6 @@
 // Utility Functions
 import { mkdir, writeFile } from "node:fs/promises";
-import fetchCookies from "./fetchCookies";
+import fetchCookies from "./FetchCookies";
 import { getDomain } from "tldts";
 
 // Types
