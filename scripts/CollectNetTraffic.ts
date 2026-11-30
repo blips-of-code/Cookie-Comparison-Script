@@ -29,7 +29,7 @@ const WEBSITES: string[] = [
 ];
 
 async function Fetch_NetTrafficChromium(_siteURL: string):Promise<ResultURL[]> {
-    const browser: Browser = await chromium.launch({
+    const browser: Browser = await webkit.launch({
             headless: true
         });
 
