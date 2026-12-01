@@ -115,13 +115,18 @@ function make_piechart_data_website(_domain_list:Domain_list[]): PieChartData {
     // For each browser (subplot)
     _domain_list.forEach(element => {
         // the layout will be the same, except for the name
-        var layout:Partial<Layout> = {
-            title: { text: element.website},
-            height: 400,
-            width: 800,
-            margin: {"t": 30, "b": 0, "l": 60, "r": 0},
+        var layout: Partial<Layout> = {
+            title: { text: element.website },
+            height: 320,
+            width: 900,
+            margin: { t: 65, b: 30, l: 20, r: 20 },
             showlegend: false,
-            grid: {rows: 1, columns: 4, xgap: 0.4, subplots: ['xy','x2y','x3y','x4y'], pattern: 'independent'}
+            grid: {
+                rows: 1,
+                columns: 3,
+                xgap: 0.15,
+                pattern: 'independent'
+            }
         }
         // data element is each domain name and its count
         const domains_array: string[] = [];
@@ -137,6 +142,10 @@ function make_piechart_data_website(_domain_list:Domain_list[]): PieChartData {
             name: element.browser,
             values: counts_array,
             labels: domains_array,
+            textinfo: 'percent',
+            textposition: 'inside',
+            hovertemplate:
+                '%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>',
             domain: {
                 row: 0,
                 column: colcount
@@ -282,8 +291,8 @@ function list_data(): void{
     const pie_m2: PieChartData = make_piechart_data_website(mozilla_runs2);
     const pie_c2: PieChartData = make_piechart_data_website(cnn_runs2);
 
-    // Set of website runs for run 1 (all browsers)
-    const google_runs3: Domain_list[] = [crun3[0], frun3[0], wrun2[0]];
+    // Set of website runs for run 3 (all browsers)
+    const google_runs3: Domain_list[] = [crun3[0], frun3[0], wrun3[0]];
     const wiki_runs3: Domain_list[] = [crun3[1], frun3[1], wrun3[1]];
     const mozilla_runs3: Domain_list[] = [crun3[2], frun3[2], wrun3[2]];
     const cnn_runs3: Domain_list[] = [crun3[3], frun3[3], wrun3[3]];

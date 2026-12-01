@@ -10,6 +10,9 @@
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 0
@@ -24,6 +27,9 @@
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 1
@@ -33,11 +39,14 @@
         "type": "pie",
         "name": "Webkit",
         "values": [
-          7
+          5
         ],
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 2
@@ -49,25 +58,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -75,25 +78,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -101,25 +98,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       }
@@ -136,6 +127,9 @@
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 0
@@ -150,6 +144,9 @@
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 1
@@ -159,11 +156,14 @@
         "type": "pie",
         "name": "Webkit",
         "values": [
-          7
+          5
         ],
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 2
@@ -175,25 +175,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -201,25 +195,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -227,25 +215,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       }
@@ -262,6 +244,9 @@
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 0
@@ -276,6 +261,9 @@
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 1
@@ -285,11 +273,14 @@
         "type": "pie",
         "name": "Webkit",
         "values": [
-          7
+          5
         ],
         "labels": [
           "wikipedia.org"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 2
@@ -301,25 +292,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -327,25 +312,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -353,25 +332,19 @@
         "title": {
           "text": "https://www.wikipedia.org"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       }
