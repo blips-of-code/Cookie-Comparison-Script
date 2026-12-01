@@ -1,6 +1,5 @@
 // Utility Functions
-import { renderPlotlyGraph, make_piecharts_chrome, make_piecharts_firefox, make_piecharts_webkit, make_piechart_website } from './Scripts/DataGraphing';
-
+import { renderPlotlyGraph, make_piechart_website } from './Scripts/DataGraphing';
 // Assets
 import AuburnLogo from './Assets/AuburnLogo.svg';
 

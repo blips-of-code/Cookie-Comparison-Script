@@ -1,0 +1,40 @@
+
+name: Test Cookie Collection and Build
+
+on:
+  push:
+    branches:
+      - szaman-testing
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Install All Browsers
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      - name: Collect Cookies
+        run: npm run collect-cookies
+
+      - name: Collect Network Traffic
+        run: npm run collect-nettraffic
+
+      - name: Build Website
+        run: npm run build

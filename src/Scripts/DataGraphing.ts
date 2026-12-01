@@ -75,9 +75,9 @@ export function make_piecharts_chrome(_htmlTags: string[]): void {
         data_traces3.push(site as Data);
     });
 
-    Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout);
-    Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout);
-    Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout);
+Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout, graphConfig);
+Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout, graphConfig);
+Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout, graphConfig);
 }
 /**Make set of pie charts, one for each run, for the Firefox browser
  * Each plot contains four subplots, one for each website
@@ -130,9 +130,9 @@ export function make_piecharts_firefox(_htmlTags: string[]): void {
         data_traces3.push(site as Data);
     });
 
-    Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout);
-    Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout);
-    Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout);
+Plotly.newPlot(_htmlTags[0], data_traces1, run1_layout, graphConfig);
+Plotly.newPlot(_htmlTags[1], data_traces2, run2_layout, graphConfig);
+Plotly.newPlot(_htmlTags[2], data_traces3, run3_layout, graphConfig);
 
 }
 /**Make set of pie charts, one for each run, for the Webkit browser
@@ -197,82 +197,107 @@ const run1_layout: Partial<Layout> = {
  * @param _htmlTags The HTML tag where the graph will be rendered.
  * @param _website the website this function is being called for (uses a different data file in each case)
  */
-export function make_piechart_website(_htmlTags: string[], _website: string): void {
-    if(_website == "Google"){
-        var runcount:number = 0;
-        //for each run
-        google_runs.forEach(element => {
-            // traces are subplot data for this run
-            const run_traces: Data[] = [];
-            // layouts for the run
-            const run_layouts: Partial<Layout>[] = [];
-            
-            // parse out the data traces
-            element.data.forEach(data_element => {
-                run_traces.push(data_element as Data);
-            });
-            // parse out the layouts
-            element.layout.forEach(layout_element => {
-                run_layouts.push(layout_element as Partial<Layout>);
-            });
-            // Plot the data as a piechart
-            Plotly.newPlot(_htmlTags[runcount], run_traces, run_layouts[runcount]);
-            // increment the runcount
-            runcount++;
-        }); 
+
+export function make_piechart_website(
+    _htmlTags: string[],
+    _website: string
+): void {
+
+    // Select the dataset for the requested website
+    const websiteRuns = {
+        Google: google_runs,
+        Wikipedia: wiki_runs,
+        Mozilla: mozilla_runs,
+        CNN: cnn_runs
+    };
+
+    const runs = websiteRuns[_website as keyof typeof websiteRuns];
+
+    if (!runs) {
+        return;
     }
-    else if(_website == "Wikipedia"){
-        var runcount:number = 0;
-        //for each run
-        wiki_runs.forEach(element => {
-            const run_traces: Data[] = [];
-            const run_layouts: Partial<Layout>[] = [];
-            
-            element.data.forEach(data_element => {
-                run_traces.push(data_element as Data);
+
+    // Create one row of pie charts for each experimental run
+    runs.forEach((element, runIndex) => {
+
+        const run_traces: Data[] = [];
+
+        element.data.forEach(data_element => {
+            run_traces.push(data_element as Data);
+        });
+
+        const browserNames = ["Chromium", "Firefox", "WebKit"];
+
+        // Calculate the total requests for each browser
+        const requestTotals = element.data.map(trace =>
+            trace.values.reduce((sum, value) => sum + value, 0)
+        );
+
+        // Create browser labels and request count labels
+        const annotations: Partial<Layout>["annotations"] = [];
+
+        browserNames.forEach((browser, index) => {
+
+            const xPosition = (index + 0.5) / 3;
+
+            // Browser name above the pie chart
+            annotations.push({
+                text: `<b>${browser}</b>`,
+                x: xPosition,
+                y: 1.15,
+                xref: "paper",
+                yref: "paper",
+                showarrow: false,
+                font: { size: 14 },
+                xanchor: "center"
             });
-            element.layout.forEach(layout_element => {
-                run_layouts.push(layout_element as Partial<Layout>);
+
+            // Total request count below the pie chart
+            annotations.push({
+                text: `${requestTotals[index]} ${requestTotals[index] === 1 ? "request" : "requests"}`,
+                x: xPosition,
+                y: -0.16,
+                xref: "paper",
+                yref: "paper",
+                showarrow: false,
+                font: { size: 12 },
+                xanchor: "center"
             });
-            Plotly.newPlot(_htmlTags[runcount], run_traces, run_layouts[runcount]);
-            runcount++;
-        }); 
-    }
-    else if(_website == "Mozilla"){
-        var runcount:number = 0;
-        //for each run
-        mozilla_runs.forEach(element => {
-            const run_traces: Data[] = [];
-            const run_layouts: Partial<Layout>[] = [];
-            
-            element.data.forEach(data_element => {
-                run_traces.push(data_element as Data);
-            });
-            element.layout.forEach(layout_element => {
-                run_layouts.push(layout_element as Partial<Layout>);
-            });
-            Plotly.newPlot(_htmlTags[runcount], run_traces, run_layouts[runcount]);
-            runcount++;
-        }); 
-    }
-    else if(_website == "CNN"){
-        var runcount:number = 0;
-        //for each run
-        cnn_runs.forEach(element => {
-            const run_traces: Data[] = [];
-            const run_layouts: Partial<Layout>[] = [];
-            
-            element.data.forEach(data_element => {
-                run_traces.push(data_element as Data);
-            });
-            element.layout.forEach(layout_element => {
-                run_layouts.push(layout_element as Partial<Layout>);
-            });
-            Plotly.newPlot(_htmlTags[runcount], run_traces, run_layouts[runcount]);
-            runcount++;
-        }); 
-    }
+        });
+
+        const layout: Partial<Layout> = {
+            ...element.layout[0] as Partial<Layout>,
+
+            title: {
+                text: `${_website} — Run ${runIndex + 1}`,
+                font: { size: 18 }
+            },
+
+            height: 360,
+            margin: { t: 100, b: 55, l: 20, r: 20 },
+
+            annotations: annotations,
+
+            uniformtext: {
+                minsize: 11,
+                mode: "hide"
+            }
+        };
+
+        const graphConfig: Partial<Config> = {
+            responsive: true,
+            displayModeBar: true
+        };
+
+        Plotly.newPlot(
+            _htmlTags[runIndex],
+            run_traces,
+            layout,
+            graphConfig
+        );
+    });
 }
+
 
 /**
 * Renders the Plotly graph.

@@ -14,6 +14,9 @@
           "gstatic.com",
           "withgoogle.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 0
@@ -23,7 +26,7 @@
         "type": "pie",
         "name": "Firefox",
         "values": [
-          31,
+          30,
           3,
           1
         ],
@@ -32,6 +35,9 @@
           "gstatic.com",
           "withgoogle.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 1
@@ -41,15 +47,16 @@
         "type": "pie",
         "name": "Webkit",
         "values": [
-          33,
-          3,
-          1
+          27,
+          3
         ],
         "labels": [
           "google.com",
-          "gstatic.com",
-          "withgoogle.com"
+          "gstatic.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 2
@@ -61,25 +68,19 @@
         "title": {
           "text": "https://www.google.com"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -87,25 +88,19 @@
         "title": {
           "text": "https://www.google.com"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -113,25 +108,146 @@
         "title": {
           "text": "https://www.google.com"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      }
+    ]
+  },
+  {
+    "data": [
+      {
+        "type": "pie",
+        "name": "Chromium",
+        "values": [
+          27,
+          2,
+          1
+        ],
+        "labels": [
+          "google.com",
+          "gstatic.com",
+          "withgoogle.com"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 0
+        }
+      },
+      {
+        "type": "pie",
+        "name": "Firefox",
+        "values": [
+          28,
+          3,
+          1
+        ],
+        "labels": [
+          "google.com",
+          "gstatic.com",
+          "withgoogle.com"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 1
+        }
+      },
+      {
+        "type": "pie",
+        "name": "Webkit",
+        "values": [
+          27,
+          3
+        ],
+        "labels": [
+          "google.com",
+          "gstatic.com"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 2
+        }
+      }
+    ],
+    "layout": [
+      {
+        "title": {
+          "text": "https://www.google.com"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      },
+      {
+        "title": {
+          "text": "https://www.google.com"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      },
+      {
+        "title": {
+          "text": "https://www.google.com"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       }
@@ -152,6 +268,9 @@
           "gstatic.com",
           "withgoogle.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 0
@@ -170,6 +289,9 @@
           "gstatic.com",
           "withgoogle.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 1
@@ -179,15 +301,16 @@
         "type": "pie",
         "name": "Webkit",
         "values": [
-          31,
-          3,
-          1
+          29,
+          3
         ],
         "labels": [
           "google.com",
-          "gstatic.com",
-          "withgoogle.com"
+          "gstatic.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 2
@@ -199,25 +322,19 @@
         "title": {
           "text": "https://www.google.com"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -225,25 +342,19 @@
         "title": {
           "text": "https://www.google.com"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -251,163 +362,19 @@
         "title": {
           "text": "https://www.google.com"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      }
-    ]
-  },
-  {
-    "data": [
-      {
-        "type": "pie",
-        "name": "Chromium",
-        "values": [
-          28,
-          2,
-          1
-        ],
-        "labels": [
-          "google.com",
-          "gstatic.com",
-          "withgoogle.com"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 0
-        }
-      },
-      {
-        "type": "pie",
-        "name": "Firefox",
-        "values": [
-          32,
-          3,
-          1
-        ],
-        "labels": [
-          "google.com",
-          "gstatic.com",
-          "withgoogle.com"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 1
-        }
-      },
-      {
-        "type": "pie",
-        "name": "Webkit",
-        "values": [
-          31,
-          3,
-          1
-        ],
-        "labels": [
-          "google.com",
-          "gstatic.com",
-          "withgoogle.com"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 2
-        }
-      }
-    ],
-    "layout": [
-      {
-        "title": {
-          "text": "https://www.google.com"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      },
-      {
-        "title": {
-          "text": "https://www.google.com"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      },
-      {
-        "title": {
-          "text": "https://www.google.com"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       }

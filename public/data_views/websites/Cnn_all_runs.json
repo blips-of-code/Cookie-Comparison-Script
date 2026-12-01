@@ -5,23 +5,14 @@
         "type": "pie",
         "name": "Chromium",
         "values": [
-          38,
-          7,
-          4,
-          6,
-          2,
-          1,
-          2
+          1
         ],
         "labels": [
-          "cnn.com",
-          "cnn.io",
-          "stripe.com",
-          "google.com",
-          "googleapis.com",
-          "onetrust.io",
-          "stripe.network"
+          "cnn.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 0
@@ -31,355 +22,28 @@
         "type": "pie",
         "name": "Firefox",
         "values": [
-          37,
-          7,
-          3,
-          4,
-          2,
-          1,
-          1,
-          2
-        ],
-        "labels": [
-          "cnn.com",
-          "cnn.io",
-          "stripe.com",
-          "google.com",
-          "googleapis.com",
-          "onetrust.io",
-          "gstatic.com",
-          "stripe.network"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 1
-        }
-      },
-      {
-        "type": "pie",
-        "name": "Webkit",
-        "values": [
-          37,
-          7,
-          4,
-          4,
-          2,
-          1,
-          1,
-          2
-        ],
-        "labels": [
-          "cnn.com",
-          "cnn.io",
-          "stripe.com",
-          "google.com",
-          "googleapis.com",
-          "onetrust.io",
-          "gstatic.com",
-          "stripe.network"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 2
-        }
-      }
-    ],
-    "layout": [
-      {
-        "title": {
-          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      },
-      {
-        "title": {
-          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      },
-      {
-        "title": {
-          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      }
-    ]
-  },
-  {
-    "data": [
-      {
-        "type": "pie",
-        "name": "Chromium",
-        "values": [
-          38,
-          7,
-          4,
-          2,
-          6,
-          1,
-          2
-        ],
-        "labels": [
-          "cnn.com",
-          "cnn.io",
-          "stripe.com",
-          "googleapis.com",
-          "google.com",
-          "onetrust.io",
-          "stripe.network"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 0
-        }
-      },
-      {
-        "type": "pie",
-        "name": "Firefox",
-        "values": [
-          37,
-          7,
-          4,
-          4,
-          2,
-          1,
-          1,
-          2
-        ],
-        "labels": [
-          "cnn.com",
-          "cnn.io",
-          "stripe.com",
-          "google.com",
-          "googleapis.com",
-          "onetrust.io",
-          "gstatic.com",
-          "stripe.network"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 1
-        }
-      },
-      {
-        "type": "pie",
-        "name": "Webkit",
-        "values": [
-          37,
-          7,
-          4,
-          4,
-          2,
-          1,
-          1,
-          2
-        ],
-        "labels": [
-          "cnn.com",
-          "cnn.io",
-          "stripe.com",
-          "google.com",
-          "googleapis.com",
-          "onetrust.io",
-          "gstatic.com",
-          "stripe.network"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 2
-        }
-      }
-    ],
-    "layout": [
-      {
-        "title": {
-          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      },
-      {
-        "title": {
-          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      },
-      {
-        "title": {
-          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
-        },
-        "height": 400,
-        "width": 800,
-        "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
-        },
-        "showlegend": false,
-        "grid": {
-          "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
-          "pattern": "independent"
-        }
-      }
-    ]
-  },
-  {
-    "data": [
-      {
-        "type": "pie",
-        "name": "Chromium",
-        "values": [
           38,
           7,
           1,
+          1,
           2,
-          6,
+          4,
+          1,
           1
         ],
         "labels": [
           "cnn.com",
           "cnn.io",
+          "optimizely.com",
           "stripe.com",
           "googleapis.com",
           "google.com",
-          "onetrust.io"
-        ],
-        "domain": {
-          "row": 0,
-          "column": 0
-        }
-      },
-      {
-        "type": "pie",
-        "name": "Firefox",
-        "values": [
-          37,
-          7,
-          3,
-          4,
-          2,
-          1,
-          1,
-          2
-        ],
-        "labels": [
-          "cnn.com",
-          "cnn.io",
-          "stripe.com",
-          "google.com",
-          "googleapis.com",
           "onetrust.io",
-          "gstatic.com",
-          "stripe.network"
+          "gstatic.com"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 1
@@ -389,11 +53,13 @@
         "type": "pie",
         "name": "Webkit",
         "values": [
-          37,
+          40,
           7,
-          4,
+          1,
           4,
           2,
+          4,
+          1,
           1,
           1,
           2
@@ -401,13 +67,18 @@
         "labels": [
           "cnn.com",
           "cnn.io",
+          "optimizely.com",
           "stripe.com",
-          "google.com",
           "googleapis.com",
+          "google.com",
           "onetrust.io",
+          "withgoogle.com",
           "gstatic.com",
           "stripe.network"
         ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
         "domain": {
           "row": 0,
           "column": 2
@@ -419,25 +90,19 @@
         "title": {
           "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -445,25 +110,19 @@
         "title": {
           "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       },
@@ -471,25 +130,313 @@
         "title": {
           "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
         },
-        "height": 400,
-        "width": 800,
+        "height": 320,
+        "width": 900,
         "margin": {
-          "t": 30,
-          "b": 0,
-          "l": 60,
-          "r": 0
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
         },
         "showlegend": false,
         "grid": {
           "rows": 1,
-          "columns": 4,
-          "xgap": 0.4,
-          "subplots": [
-            "xy",
-            "x2y",
-            "x3y",
-            "x4y"
-          ],
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      }
+    ]
+  },
+  {
+    "data": [
+      {
+        "type": "pie",
+        "name": "Chromium",
+        "values": [
+          1
+        ],
+        "labels": [
+          "cnn.com"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 0
+        }
+      },
+      {
+        "type": "pie",
+        "name": "Firefox",
+        "values": [
+          38,
+          7,
+          1,
+          1,
+          2,
+          4,
+          1,
+          1
+        ],
+        "labels": [
+          "cnn.com",
+          "cnn.io",
+          "optimizely.com",
+          "stripe.com",
+          "googleapis.com",
+          "google.com",
+          "onetrust.io",
+          "gstatic.com"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 1
+        }
+      },
+      {
+        "type": "pie",
+        "name": "Webkit",
+        "values": [
+          40,
+          7,
+          1,
+          4,
+          2,
+          4,
+          1,
+          1,
+          2
+        ],
+        "labels": [
+          "cnn.com",
+          "cnn.io",
+          "optimizely.com",
+          "stripe.com",
+          "googleapis.com",
+          "google.com",
+          "onetrust.io",
+          "gstatic.com",
+          "stripe.network"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 2
+        }
+      }
+    ],
+    "layout": [
+      {
+        "title": {
+          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      },
+      {
+        "title": {
+          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      },
+      {
+        "title": {
+          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      }
+    ]
+  },
+  {
+    "data": [
+      {
+        "type": "pie",
+        "name": "Chromium",
+        "values": [
+          1
+        ],
+        "labels": [
+          "cnn.com"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 0
+        }
+      },
+      {
+        "type": "pie",
+        "name": "Firefox",
+        "values": [
+          38,
+          1,
+          7,
+          1,
+          2,
+          4,
+          1,
+          1
+        ],
+        "labels": [
+          "cnn.com",
+          "optimizely.com",
+          "cnn.io",
+          "stripe.com",
+          "googleapis.com",
+          "google.com",
+          "onetrust.io",
+          "gstatic.com"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 1
+        }
+      },
+      {
+        "type": "pie",
+        "name": "Webkit",
+        "values": [
+          40,
+          7,
+          1,
+          4,
+          2,
+          4,
+          1,
+          1,
+          2
+        ],
+        "labels": [
+          "cnn.com",
+          "cnn.io",
+          "optimizely.com",
+          "stripe.com",
+          "googleapis.com",
+          "google.com",
+          "onetrust.io",
+          "gstatic.com",
+          "stripe.network"
+        ],
+        "textinfo": "percent",
+        "textposition": "inside",
+        "hovertemplate": "%{label}<br>Requests: %{value}<br>%{percent}<extra></extra>",
+        "domain": {
+          "row": 0,
+          "column": 2
+        }
+      }
+    ],
+    "layout": [
+      {
+        "title": {
+          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      },
+      {
+        "title": {
+          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
+          "pattern": "independent"
+        }
+      },
+      {
+        "title": {
+          "text": "https://edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"
+        },
+        "height": 320,
+        "width": 900,
+        "margin": {
+          "t": 65,
+          "b": 30,
+          "l": 20,
+          "r": 20
+        },
+        "showlegend": false,
+        "grid": {
+          "rows": 1,
+          "columns": 3,
+          "xgap": 0.15,
           "pattern": "independent"
         }
       }
