@@ -33,8 +33,20 @@ jobs:
       - name: Collect Cookies
         run: npm run collect-cookies
 
-      - name: Collect Network Traffic
-        run: npm run collect-nettraffic
+      - name: Collect Network Traffic - Three Runs
+        run: |
+          for run in 1 2 3; do
+            echo "===== Experimental Run $run ====="
+            npm run collect-nettraffic
+            mkdir -p "public/data/Requests_run${run}"
+            cp public/data/request_urls_*.json "public/data/Requests_run${run}/"
+          done
+
+      - name: Upload Experimental Data
+        uses: actions/upload-artifact@v4
+        with:
+          name: network-traffic-data
+          path: public/data/Requests_run*/
 
       - name: Build Website
         run: npm run build
