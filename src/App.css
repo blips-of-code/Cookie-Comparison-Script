@@ -52,6 +52,18 @@ body {
     margin: 0;
 }
 
+button {
+    margin-bottom: 20px;
+    width: 100px;
+    height: 40px;
+}
+
+.js-plotly-plot .plot-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
 h1,
 h2 {
     font-family: var(--heading);

@@ -1,5 +1,5 @@
 // Utility Functions
-import { renderPlotlyGraph, make_piechart_website } from './Scripts/DataGraphing';
+import { make_piechart_website } from './Scripts/DataGraphing';
 // Assets
 import AuburnLogo from './Assets/AuburnLogo.svg';
 
@@ -25,11 +25,16 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <h1>Auburn COMP5370</h1>
     <h2>Cookie Comparison Script</h2>
     <p>This project compares fetched third-party cookies and tracking cookies from different sources.</p>
-    <p>Add instructions here.</p>
+    <p>The cookies used in this project have been pre-fetched (using Playwright browsers) and stored in the data folder of this project.</p>
 
     <br>
 
-    <p>Add stuff here.</p>
+    <p>Click any of the four site buttons below to view the retrieved cookie data for each site.</p>
+    <p>Note the 3 different runs for each site, each run comparing 3 different browsers: Chrome, Firefox, and Webkit.</p>
+
+    <br>
+
+    <p>The plots displayed are interactive and allow you to hover over the data points to see more information.</p>
 
     <br>
 
@@ -79,7 +84,6 @@ fourthButton.addEventListener('click', () => displaySiteCookieData("edition.cnn.
    * @param _siteURL - The site URL to visit.
    */
 const displaySiteCookieData = async (_siteURL: string): Promise<void> => {
-    renderPlotlyGraph("plotlyGraph");
     if(_siteURL == "www.google.com"){
       // make_piecharts_chrome(["pie1","pie2","pie3"]);
       make_piechart_website(["pie1","pie2","pie3"], "Google");
