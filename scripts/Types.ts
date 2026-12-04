@@ -49,6 +49,7 @@ export interface Domain_list{
     domains: Domain_entry[];
 }
 
+import { type Data, type Layout} from 'plotly.js-dist-min';
 export interface PieChartData {
     data: Data[];
     layout: Partial<Layout>[];
