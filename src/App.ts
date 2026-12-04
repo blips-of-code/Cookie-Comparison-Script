@@ -116,22 +116,3 @@ const displaySiteCookieData = async (_siteURL: string): Promise<void> => {
       make_piechart_website(["pie1","pie2","pie3"], "CNN");
     }
 }
-
-const makeDownload = async (_siteURL: string): Promise<void> => {
-    if(_siteURL == "www.google.com"){
-      // make_piecharts_chrome(["pie1","pie2","pie3"]);
-      
-    }
-    if(_siteURL == "www.wikipedia.com"){
-      // make_piecharts_firefox(["pie1","pie2","pie3"]);
-      make_piechart_website(["pie1","pie2","pie3"], "Wikipedia");
-    }
-    if(_siteURL == "www.mozilla.org"){
-      // make_piecharts_webkit(["pie1","pie2","pie3"]);
-      make_piechart_website(["pie1","pie2","pie3"], "Mozilla");
-    }
-    if(_siteURL == "edition.cnn.com/2026/11/12/sport/what-to-know-for-nfl-week-10"){
-      // make_piecharts_webkit(["pie1","pie2","pie3"]);
-      make_piechart_website(["pie1","pie2","pie3"], "CNN");
-    }
-}
