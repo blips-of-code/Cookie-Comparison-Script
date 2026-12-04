@@ -2,7 +2,7 @@
 import Plotly from 'plotly.js-dist-min';
 
 // Types
-import type { Data, Layout, Config } from 'plotly.js-dist-min';
+import { type Data, type Layout, type Config } from 'plotly.js-dist-min';
 
 // Data
 // Organized by Browser and Run (inefficient, should probably change)
