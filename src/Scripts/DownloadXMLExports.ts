@@ -1,6 +1,8 @@
 
 // Utility
 import { makeXMLCookie, downloadXMLCookie} from '../../scripts/XMLExport.ts'
+
+// Types
 import { type WebsiteResult } from '../../scripts/Types.ts'
 
 // Data
